@@ -1,0 +1,58 @@
+---
+layout: diary
+
+title:  "New Faces"
+
+date:   2026-12-05 19:00:00 -0600
+
+categories: diary
+
+type: "diary"
+
+
+tags: [project]
+
+description: "Photos taken during a trip to Columbus, Indiana, 1–4 December 2026."
+
+image: /assets/images/diary/L1009368-2.jpg
+
+image_alt: "A portrait by a brick wall: blue hair, glasses, chin resting on one hand, smiling off to the side."
+
+about: "NA"
+
+caption: "NA"
+
+client: "Self"
+
+published: true
+
+---
+Photos taken during a trip to Columbus, Indiana, 1–4 December 2026.
+
+<figure>
+  <img src="/assets/images/diary/L1009368-2.jpg" alt="Blue hair and rectangular glasses, chin resting on one hand, smiling off to the side in front of a brick wall.">
+</figure>
+
+<figure>
+  <img src="/assets/images/diary/L1009942-2.jpg" alt="Standing almost lost in shadow, dark hair with a fringe, a rust cardigan catching the only light, a glass on the table below.">
+</figure>
+
+<figure>
+  <img src="/assets/images/diary/L1000275-2.jpg" alt="Leaning on a kitchen table in window light, glasses and a wide smile, a handmade mug in front, the blinds striping the light across a black top.">
+</figure>
+
+<figure>
+  <img src="/assets/images/diary/L1000213-3.jpg" alt="Close in on a grey beard and a tattooed arm, one hand to the head, looking up and away against a pale wall.">
+</figure>
+
+<figure>
+  <img src="/assets/images/diary/L1000638-2.jpg" alt="A black top hat, glasses and a patterned shirt under a worn jacket, looking down with a half smile.">
+</figure>
+
+<figure>
+  <img src="/assets/images/diary/L1009455-2.jpg" alt="Glasses and a moustache in a shaft of window light, mid-sentence with one hand raised, a framed poster on the wall behind.">
+</figure>
+
+<figure>
+  <img src="/assets/images/diary/L1009688.jpg" alt="Looking straight up under a ceiling light, dark beard and black jacket, a patterned wall soft behind.">
+</figure>
