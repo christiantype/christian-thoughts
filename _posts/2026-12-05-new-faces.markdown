@@ -14,6 +14,8 @@ tags: [project]
 
 description: "Photos taken during a trip to Columbus, Indiana, 1–4 December 2026."
 
+redirect_from: /diary/2026/12/06/new-faces.html
+
 image: /assets/images/diary/L1009368-2.jpg
 
 image_alt: "A portrait by a brick wall: blue hair, glasses, chin resting on one hand, smiling off to the side."
