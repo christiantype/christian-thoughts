@@ -3,7 +3,7 @@ layout: diary
 
 title:  "New Faces"
 
-date:   2026-12-05 19:00:00 -0600
+date:   2026-12-05 12:00:00 -0600
 
 categories: diary
 
