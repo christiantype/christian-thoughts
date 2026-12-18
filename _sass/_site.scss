@@ -804,6 +804,21 @@ pre {
       }
     }
 
+    // Tiles: three across on wider screens so many images read at once (e.g. The Past).
+    // Each image keeps its own proportions; rows align at the top.
+    .post-grid--tiles {
+      align-items: start;
+
+      img {
+        border: 0;
+        border-radius: 0;
+      }
+
+      @media (min-width: 700px) {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
     // Inline links: squiggly underline in the accent red.
     // font-size: 1em so links don't compound to a smaller step than the body.
     a,

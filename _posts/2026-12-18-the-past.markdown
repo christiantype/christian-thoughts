@@ -1,0 +1,71 @@
+---
+layout: diary
+
+title:  "The Past"
+
+date:   2026-12-18 09:00:00 -0500
+
+categories: diary
+
+type: "diary"
+
+
+tags: [project]
+
+description: "Design exercises done many moons ago."
+
+image: /assets/images/diary/the-past/20200915_faculty_social-media_poster_2.jpg
+
+image_alt: "Chalk words on black over a green-tinted photo: Dreaming, Bitter Tang, Fierce Wind Blowing, Lovely Mess, Out in the Rain, Gravitas, Quiet Dancing."
+
+about: "NA"
+
+caption: "NA"
+
+client: "Self"
+
+published: true
+
+---
+Design exercises done many moons ago.
+
+
+<div class="post-grid post-grid--tiles">
+<img src="/assets/images/diary/the-past/20200913_faculty-logo.jpg" alt="A red smear fading to white, a violet glow at its centre.">
+<img src="/assets/images/diary/the-past/20200915_faculty_social-media_poster_2.jpg" alt="Chalk words on black over a green-tinted photo: Dreaming, Bitter Tang, Fierce Wind Blowing, Lovely Mess, Out in the Rain, Gravitas, Quiet Dancing.">
+<img src="/assets/images/diary/the-past/20200916_IWHO.jpg" alt="“Who have I” repeated in white over a magenta flower.">
+<img src="/assets/images/diary/the-past/20200920_wu_30.jpg" alt="A red poem, “It never leaves your heart”, over a red spray of dots on white.">
+<img src="/assets/images/diary/the-past/20200921_curiosity-driven.jpg" alt="A blurred face behind a grid of red, blue and yellow dots, edged in yellow and blue.">
+<img src="/assets/images/diary/the-past/20200922_shinzen-Y.jpg" alt="Concentration, Clarity and Equanimity scrawled in white over a misty treeline, Equanimity crossed out and written again.">
+<img src="/assets/images/diary/the-past/20200922_wu_21.jpg" alt="“Art + Delight” and “Trash” scrawled in white across a woman’s face.">
+<img src="/assets/images/diary/the-past/20200922_zlmc_photos.jpg" alt="A grey radial blur bursting out from a dark centre.">
+<img src="/assets/images/diary/the-past/20200923_wu_1.jpg" alt="“The world burns & I don’t care” in yellow over a burnt red-orange landscape.">
+<img src="/assets/images/diary/the-past/20200923_wu_20.jpg" alt="A tinted collage of a reclining figure, “Thresholds” spaced across the middle.">
+<img src="/assets/images/diary/the-past/20200923_wu_5.jpg" alt="A Huxley quotation on mental illness and normality, set over a blurred hand.">
+<img src="/assets/images/diary/the-past/20200928_wu_9.jpg" alt="A black scribble over a faint seated figure on white.">
+<img src="/assets/images/diary/the-past/20210203_wu_37.jpg" alt="“Question popular opinion” set around a blurred black-and-white hand.">
+<img src="/assets/images/diary/the-past/20210209_wu_39.jpg" alt="A streak of red, white and blue light slashing across a blue field.">
+<img src="/assets/images/diary/the-past/20210303_wu_44.jpg" alt="Handwritten lines, “At dawn the critters take the shape of an empty…”, over white flowers on black.">
+<img src="/assets/images/diary/the-past/20210304_wu_45.jpg" alt="A blurred black-and-white portrait in sunglasses, “Underbelly” in small type.">
+<img src="/assets/images/diary/the-past/20210608_wu_51.jpg" alt="“The fountain of speech nourishes the spirit” and the Eightfold Path in white handwriting on black.">
+<img src="/assets/images/diary/the-past/20210609_wu_52.jpg" alt="A blue pen diagram of individual, world and community over a collage with torn blue paper.">
+<img src="/assets/images/diary/the-past/20210615_wu_54.jpg" alt="A pink and red ink bloom on white, typed below: “He was pinned between the two and his body went ‘Splat!’”">
+<img src="/assets/images/diary/the-past/20210615_wu_55.jpg" alt="Three dead wasps on white, the words “found objects” broken up around them.">
+<img src="/assets/images/diary/the-past/20210629_wu_56.jpg" alt="“Reduce suffering” scrawled over a red and violet field.">
+<img src="/assets/images/diary/the-past/20210723_wu_60.jpg" alt="A red field with small white words scattered across it and three white bursts.">
+<img src="/assets/images/diary/the-past/20210810_wu_62.jpg" alt="A blurred figure in blue, “we ain’t got no friends, our troubles never end” written across.">
+<img src="/assets/images/diary/the-past/20210829_wu_66.jpg" alt="Violet insects on a plum ground.">
+<img src="/assets/images/diary/the-past/20210905_wu_67.jpg" alt="A painted face, eyes and lips in red, under lines of serif text.">
+<img src="/assets/images/diary/the-past/20211103_wu_69.jpg" alt="A chalkboard list in handwriting with typed lines beside it.">
+<img src="/assets/images/diary/the-past/20211105_wu_72.jpg" alt="Condensed type over a sketched hillside and a clown’s face.">
+<img src="/assets/images/diary/the-past/20211213_wu_70.jpg" alt="A red and black blotted image.">
+<img src="/assets/images/diary/the-past/20220124_blue-wrists.jpg" alt="A yellow hand with words written across the palm and fingers, a sunflower above.">
+<img src="/assets/images/diary/the-past/20220131_she-talks-to-rainbows.jpg" alt="“Talks to birds, talks to angels, talks to trees…” in pink around a pink burst.">
+<img src="/assets/images/diary/the-past/20220201_earth-client.jpg" alt="“Plan our client earth” layered in red and white over a red figure on black.">
+<img src="/assets/images/diary/the-past/20220227_reggae.jpg" alt="Lee “Scratch” Perry in black and white, “the upsetter, 1936–2021”.">
+<img src="/assets/images/diary/the-past/20220414_wu_71.jpg" alt="A pink heart glowing on blue, “radical love itself” below.">
+<img src="/assets/images/diary/the-past/20220518_wu_75.jpg" alt="A handwritten manifesto on the design process, signed Faculty.">
+<img src="/assets/images/diary/the-past/20220527_wu_77.jpg" alt="“Trust is just a word, it doesn’t mean anything, even more so when used in business” spread over a dark red gradient.">
+<img src="/assets/images/diary/the-past/20220830_issa.jpg" alt="A blurred figure under pale blue, “traces of” and “that we are” in small type.">
+<img src="/assets/images/diary/the-past/20230417_home_52.jpg" alt="Black-and-white flowers and a pink and blue figure, “shared stewardship” and “high levels of harmony” curving above.">
+</div>
