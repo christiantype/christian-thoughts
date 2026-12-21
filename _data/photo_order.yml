@@ -1,6 +1,7 @@
 # Display order — newest first by EXIF capture date (file date if none).
 # Regenerate with bin/generate-photo-order.py after adding images.
 
+- "L1001566.jpg"   # 2026:12:18 14:59:05
 - "L1001557.jpg"   # 2026:12:18 14:29:31
 - "L1001525-3.jpg"   # 2026:12:16 18:44:32
 - "L1001497.jpg"   # 2026:12:16 17:50:06
